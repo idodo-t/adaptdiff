@@ -12,3 +12,4 @@ outputs/
 *.ckpt
 *.pt
 !results/figures/*.png
+.gradio/
