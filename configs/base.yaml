@@ -1,17 +1,25 @@
-# Configuration de référence (baseline) : toutes les valeurs sont lues ici.
-modele:
-  id: "runwayml/stable-diffusion-v1-5"   # À VÉRIFIER sur Hugging Face au début du projet
-  dtype: "float16"
-generation:
-  resolution: 512
-  pas: 50
-  guidance: 7.5
-  solveur: "ddim"          # ddim | euler | dpmpp | unipc
+modele: stable-diffusion-v1-5/stable-diffusion-v1-5
+resolution: 512
+guidance: 7.5
+precision: fp16
 graines: [0, 1, 2]
-prompts:
-  calibration: "prompts/calibration_300.txt"
-  test: "prompts/test_700.txt"
-  manuels: "prompts/manuels_50.csv"
-sorties:
-  csv_dir: "results/raw"
-  images_dir: "outputs"      # sur Drive : AdaptDiff/outputs
+reference: ref50
+adaptatif: {epsilon: 0.05, k: 2, min_pas: 8, seuil_mots: 11, cible_lpips: 0.10}
+methodes:
+  ref50:     {solveur: ddim,  pas: 50}
+  ddim20:    {solveur: ddim,  pas: 20}
+  euler20:   {solveur: euler, pas: 20}
+  unipc20:   {solveur: unipc, pas: 20}
+  dpm10:     {solveur: dpm,   pas: 10}
+  dpm15:     {solveur: dpm,   pas: 15}
+  dpm20:     {solveur: dpm,   pas: 20}
+  dpm25:     {solveur: dpm,   pas: 25}
+  lcm4:      {solveur: lcm,   pas: 4, guidance: 1.0, lcm: true}
+  deepcache: {solveur: ddim,  pas: 50, deepcache: 3}
+  tome:      {solveur: ddim,  pas: 50, tome: 0.5}
+  sans_sdpa: {solveur: ddim,  pas: 50, attention: classique}
+  compile:   {solveur: ddim,  pas: 50, compile: true}
+  adapt_a:   {solveur: dpm,   pas: 25, adaptatif: arret}
+  adapt_b:   {solveur: dpm,   pas: 25, adaptatif: saut}
+  adapt_c:   {solveur: dpm,   pas: 25, adaptatif: prompt}
+  combo:     {solveur: dpm,   pas: 25, adaptatif: arret, deepcache: 3}

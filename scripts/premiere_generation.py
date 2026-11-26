@@ -1,11 +1,15 @@
-"""Première génération de contrôle (phase 1). Lancer : python scripts/premiere_generation.py"""
-import os, sys
-sys.path.insert(0, "src")
-from adaptdiff.pipeline import charger_config, creer_pipeline, generer
+"""Image de contrôle."""
+import sys
+from pathlib import Path
 
-cfg = charger_config()
-pipe = creer_pipeline(cfg)
-image, t, mem = generer(pipe, "a red bicycle leaning against a brick wall", graine=0, cfg=cfg)
-os.makedirs("outputs", exist_ok=True)
-image.save("outputs/test_00.png")
-print(f"OK : {t:.2f} s, pic mémoire {mem:.2f} Go -> outputs/test_00.png")
+RACINE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RACINE / "src"))
+from adaptdiff import pipeline
+
+cfg = pipeline.lire_config(RACINE / "configs" / "base.yaml")
+pipe = pipeline.charger(cfg)
+pipeline.choisir_solveur(pipe, "ddim")
+r = pipeline.generer(pipe, "a red bicycle against a wall", 0, 50)
+Path("outputs").mkdir(exist_ok=True)
+r["image"].save("outputs/test_00.png")
+print(f"OK : {r['temps_s']} s, pic mémoire {r['memoire_go']} Go -> outputs/test_00.png")

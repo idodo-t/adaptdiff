@@ -1,0 +1,5 @@
+epsilon: 0.05
+epsilon_prompt:
+  complexe: 0.03
+  simple: 0.05
+k: 1
