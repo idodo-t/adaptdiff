@@ -40,6 +40,10 @@ def main():
                      ).to_csv(detail, mode="a", index=False, header=not detail.exists())
 
     tout = donnees.merge(pd.read_csv(detail), on="identifiant")
+    noires = tout.image.map(lambda x: Image.open(x).getbbox() is None)
+    exclus = set(zip(tout[noires].prompt_id, tout[noires].graine))
+    tout = tout[[c not in exclus for c in zip(tout.prompt_id, tout.graine)]]
+    print("Paires exclues (filtre de securite) :", sorted(exclus))
     resume = tout.groupby("methode", sort=False).agg(
         n=("identifiant", "count"), temps_moy=("temps_s", "mean"), temps_ecart=("temps_s", "std"),
         memoire_go=("memoire_go", "max"), pas_moy=("pas_effectifs", "mean"),
