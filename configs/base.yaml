@@ -1,0 +1,17 @@
+# Configuration de référence (baseline) : toutes les valeurs sont lues ici.
+modele:
+  id: "runwayml/stable-diffusion-v1-5"   # À VÉRIFIER sur Hugging Face au début du projet
+  dtype: "float16"
+generation:
+  resolution: 512
+  pas: 50
+  guidance: 7.5
+  solveur: "ddim"          # ddim | euler | dpmpp | unipc
+graines: [0, 1, 2]
+prompts:
+  calibration: "prompts/calibration_300.txt"
+  test: "prompts/test_700.txt"
+  manuels: "prompts/manuels_50.csv"
+sorties:
+  csv_dir: "results/raw"
+  images_dir: "outputs"      # sur Drive : AdaptDiff/outputs
