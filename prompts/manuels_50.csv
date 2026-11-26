@@ -1,3 +1,51 @@
 id,categorie,prompt
 1,simple,a red apple on a white table
 2,simple,a single tree in a green field
+3,simple,a yellow rubber duck on water
+4,simple,a black cat sitting on a sofa
+5,simple,a blue coffee mug on a wooden desk
+6,simple,a white sailboat on a calm sea
+7,simple,a lone mountain under a clear sky
+8,simple,a bowl of oranges
+9,simple,a red bicycle against a wall
+10,simple,a green frog on a lily pad
+11,simple,a snowman in a snowy yard
+12,simple,a wooden chair in an empty room
+13,simple,a bouquet of sunflowers in a vase
+14,simple,a brown horse in a meadow
+15,simple,a lighthouse on a cliff
+16,simple,a glass of orange juice on a table
+17,simple,a small house with a red roof
+18,simple,a full moon over a dark sky
+19,simple,a pair of white sneakers on the floor
+20,simple,a parrot on a branch
+21,simple,a slice of pizza on a plate
+22,simple,a hot air balloon in the sky
+23,simple,a pink flower in the rain
+24,simple,a stack of old books
+25,simple,a golden retriever lying on grass
+26,complexe,a crowded street market at sunset with colorful stalls and people bargaining
+27,complexe,a futuristic city with flying cars and neon signs reflected in wet streets
+28,complexe,a cozy library with floor-to-ceiling shelves and a fireplace and a sleeping cat
+29,complexe,an astronaut riding a horse on mars with earth visible in the sky
+30,complexe,a busy kitchen with a chef flipping vegetables in a pan and steam rising
+31,complexe,a medieval castle on a hill surrounded by fog and a river with small boats
+32,complexe,a group of children playing soccer in a rainy village street
+33,complexe,an underwater coral reef with tropical fish and a sea turtle and sunbeams
+34,complexe,a rainy night in tokyo with umbrellas and glowing shop signs
+35,complexe,a violinist playing on a rooftop at dawn above a foggy city
+36,complexe,a cluttered workshop with tools and half built robots and warm lamp light
+37,complexe,a train crossing a stone bridge in autumn mountains with golden trees
+38,complexe,a festival with lanterns floating over a lake and crowds on the shore
+39,complexe,a detailed still life with fruit and glass bottles and a lace tablecloth by a window
+40,complexe,a desert caravan of camels at golden hour with long shadows on the dunes
+41,complexe,a wizard reading a glowing book in a tower filled with potions and candles
+42,complexe,a busy airport terminal with travelers and large windows and morning light
+43,complexe,a viking ship in a storm with huge waves and lightning in the sky
+44,complexe,a greenhouse full of exotic plants with a woman watering orchids
+45,complexe,a snowy village at night with lit windows and smoke from chimneys and northern lights
+46,complexe,a street musician and a crowd under an old arcade in paris
+47,complexe,a pirate cove with a wrecked ship and treasure chests and a parrot
+48,complexe,a farmer's field at harvest with a tractor and hay bales and a stormy sky
+49,complexe,an old clock shop with dozens of clocks and an elderly man repairing a watch
+50,complexe,a cyclist climbing a winding mountain road with a valley and clouds below
