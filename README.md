@@ -21,3 +21,8 @@ python scripts/preparer_prompts.py chemin/vers/captions_val2017.json
 Voir `docs/` pour le cahier des charges, la théorie et le journal de bord.
 `configs/base.yaml` contient tous les paramètres de référence ; `results/raw/` les CSV d'expériences.
 Les images et les poids ne sont pas versionnés (Google Drive : `AdaptDiff/outputs`).
+
+## Notebook reconstruit
+Le notebook Colab complet est disponible dans `notebooks/AdaptDiff.ipynb`.
+Il couvre le mini-DDPM MNIST, Stable Diffusion 1.5, les variantes adaptatives,
+le benchmark, les résultats documentés et le lancement Gradio.
